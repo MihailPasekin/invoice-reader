@@ -1,0 +1,18 @@
+{
+ "tipo": "factura",
+ "proveedor": "Limpiezas Cabo Huertas S.L.",
+ "nif": "B00000067",
+ "numero": null,
+ "fecha": "2026-12-16",
+ "impuestos": [
+  {
+   "base": "240,00",
+   "porcentaje": "21 %",
+   "cuota": "50,40"
+  }
+ ],
+ "recargo": null,
+ "irpf": null,
+ "total": "290,40",
+ "dudas": []
+}

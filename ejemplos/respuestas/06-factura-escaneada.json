@@ -1,0 +1,18 @@
+{
+ "tipo": "factura",
+ "proveedor": "Ferretería Benacantil S.L.",
+ "nif": "B00000059",
+ "numero": "FB 2026-88",
+ "fecha": "2026-12-15",
+ "impuestos": [
+  {
+   "base": "87,35",
+   "porcentaje": "21 %",
+   "cuota": "18,34"
+  }
+ ],
+ "recargo": null,
+ "irpf": null,
+ "total": "105,69",
+ "dudas": []
+}

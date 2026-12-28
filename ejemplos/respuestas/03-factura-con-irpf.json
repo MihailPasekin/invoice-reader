@@ -1,0 +1,18 @@
+{
+ "tipo": "factura",
+ "proveedor": "Lucía Ejemplo Prats",
+ "nif": "00000001R",
+ "numero": "24-2026",
+ "fecha": "2026-12-11",
+ "impuestos": [
+  {
+   "base": "600,00",
+   "porcentaje": "21 %",
+   "cuota": "126,00"
+  }
+ ],
+ "recargo": null,
+ "irpf": "90,00",
+ "total": "636,00",
+ "dudas": []
+}

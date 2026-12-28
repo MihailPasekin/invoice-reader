@@ -1,0 +1,23 @@
+{
+ "tipo": "factura",
+ "proveedor": "Distribuciones Postiguet S.L.",
+ "nif": "B00000026",
+ "numero": "2026/1187",
+ "fecha": "2026-12-10",
+ "impuestos": [
+  {
+   "base": "300,00",
+   "porcentaje": "10 %",
+   "cuota": "30,00"
+  },
+  {
+   "base": "1.250,40",
+   "porcentaje": "21 %",
+   "cuota": "262,58"
+  }
+ ],
+ "recargo": null,
+ "irpf": null,
+ "total": "1.842,98",
+ "dudas": []
+}

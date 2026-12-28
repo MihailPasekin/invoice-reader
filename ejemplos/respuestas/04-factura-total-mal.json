@@ -1,0 +1,18 @@
+{
+ "tipo": "factura",
+ "proveedor": "Talleres Montgó S.L.",
+ "nif": "B00000034",
+ "numero": "T-031",
+ "fecha": "2026-12-12",
+ "impuestos": [
+  {
+   "base": "1.150,00",
+   "porcentaje": "21 %",
+   "cuota": "241,50"
+  }
+ ],
+ "recargo": null,
+ "irpf": null,
+ "total": "1.319,50",
+ "dudas": []
+}

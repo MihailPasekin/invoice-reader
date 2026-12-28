@@ -1,0 +1,18 @@
+{
+ "tipo": "factura",
+ "proveedor": "=Servicios Tossal S.L.",
+ "nif": "B00000075",
+ "numero": "S-9",
+ "fecha": "2026-12-17",
+ "impuestos": [
+  {
+   "base": "50,00",
+   "porcentaje": "21 %",
+   "cuota": "10,50"
+  }
+ ],
+ "recargo": null,
+ "irpf": null,
+ "total": "60,50",
+ "dudas": []
+}
